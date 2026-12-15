@@ -1,0 +1,10 @@
+services:
+  viewer:
+    build: .
+    # default bridge: this host has no free address pool for a per-project network
+    network_mode: bridge
+    volumes:
+      - ${CLAUDE_CONFIG_DIR:-${HOME}/.claude}:/claude:ro
+    ports:
+      # localhost only: transcripts contain everything Claude read, including secrets
+      - "127.0.0.1:8377:8000"
