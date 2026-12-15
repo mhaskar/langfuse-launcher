@@ -8,6 +8,10 @@ Suppose an LLM app reports that a document is missing. The final answer alone ca
 
 Each run gets a new session ID and workspace, so you can repeat a prompt with a different skill and compare the traces. The launcher traces the selected CLI. It does not automatically instrument a separate app that the CLI starts.
 
+## Screenshots
+
+![Debugging LLM attack paths in Langfuse](screenshots/attack-paths-llm-debugging.png)
+
 ## Quick start
 
 You need Python 3.10+, Docker with Compose v2 and a signed-in CLI. For Copilot, install `copilot`. For Claude, have `claude`, `claude-code` and `uv` on your `PATH`. The launcher uses `claude` to install the tracing plugin and `claude-code` to start the session.
